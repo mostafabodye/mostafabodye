@@ -11,13 +11,17 @@ import {
   ExternalLink,
   ArrowUpRight,
   MessageSquare,
-  X
+  X,
+  Layers,
+  Truck
 } from 'lucide-react';
 import { enterpriseProjects } from './data/enterpriseProjects';
 import Cinematic3DHero from './components/Cinematic3DHero';
 
-// ── 8 PRIMARY CATEGORIES (MATCHING USER REFERENCE SCREENSHOT) ─────────────
+// ── PRIMARY CATEGORIES ─────────────
 const NAV_CATEGORIES = [
+  { id: 'all', en: 'All Projects', ar: 'جميع المشاريع', icon: Layers, titleEn: 'All Featured & Enterprise Projects', titleAr: 'مواقعنا والأوناش ثم السعودية والإمارات ومصر' },
+  { id: 'winch', en: 'Winches & Fleet', ar: 'مواقع الأوناش', icon: Truck, titleEn: 'Winch & Roadside Rescue Websites', titleAr: 'مواقع الأوناش والإنقاذ السريع' },
   { id: 'companies', en: 'Companies', ar: 'شركات', icon: Building2, titleEn: 'Companies Websites', titleAr: 'مواقع الشركات' },
   { id: 'ecommerce', en: 'Ecommerce', ar: 'تجارة إلكترونية', icon: ShoppingCart, titleEn: 'Ecommerce Websites', titleAr: 'مواقع المتاجر والبراندات' },
   { id: 'courses', en: 'Courses', ar: 'كورسات', icon: GraduationCap, titleEn: 'Courses Websites', titleAr: 'منصات الكورسات والتعليم' },
@@ -29,14 +33,17 @@ const NAV_CATEGORIES = [
 ];
 
 export default function App() {
-  const [activeCategory, setActiveCategory] = useState('companies');
+  const [activeCategory, setActiveCategory] = useState('all');
   const [selectedModalProject, setSelectedModalProject] = useState(null);
   const [lang, setLang] = useState('en');
 
-  // Filter projects by active category
+  // Filter projects by active category while preserving flagship-first & KSA -> UAE -> Egypt order
   const categoryProjects = useMemo(() => {
-    const projs = enterpriseProjects.filter(p => p.section === activeCategory || (activeCategory === 'realestate' && p.section === 'tourism'));
-    return projs.length > 0 ? projs : enterpriseProjects.slice(0, 15);
+    if (activeCategory === 'all') return enterpriseProjects;
+    const projs = enterpriseProjects.filter(
+      (p) => p.section === activeCategory || (activeCategory === 'realestate' && p.section === 'tourism')
+    );
+    return projs.length > 0 ? projs : enterpriseProjects;
   }, [activeCategory]);
 
   const currentCategoryMeta = NAV_CATEGORIES.find(c => c.id === activeCategory) || NAV_CATEGORIES[0];

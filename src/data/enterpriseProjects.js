@@ -1,59 +1,204 @@
-// Ultra-Dense Enterprise Projects Dataset (90+ Real Production Sites)
-export const enterpriseProjects = [
+import { getAssetUrl } from '../utils/assets';
+
+// 1. OUR OWN CREATED WEBSITES & OLD PORTFOLIO PROJECTS (SHOWN FIRST!)
+const ourFlagshipProjects = [
+  // ── Winch Websites (مواقع الأوناش) ──
   {
-    "id": "onash-masr",
-    "section": "winch",
-    "title": "منصة أوناش مصر الموحدة",
-    "titleEn": "Onash Masr Dispatch",
-    "url": "https://winchmagdyelharby.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-elkadyauto-2025-12-16-04_11_15-1-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-awlad-hegazy",
+    section: "winch",
+    title: "ونش إنقاذ أولاد حجازي",
+    titleEn: "Awlad Hegazy Winch",
+    url: "https://winch-enqaz.com/",
+    image: getAssetUrl("/assets/images/winch_mostashar_real.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
   {
-    "id": "winch-alisoker",
-    "section": "winch",
-    "title": "ونش أولاد سكر",
-    "titleEn": "Ali Soker Winch",
-    "url": "https://alisokerwinch.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-halaauto-2025-12-16-04_14_02-1-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-elsaeed",
+    section: "winch",
+    title: "ونش السعيد للإنقاذ السريع",
+    titleEn: "El Saeed Winch",
+    url: "https://elsaeedwinch.com/",
+    image: getAssetUrl("/assets/images/winch_elsaeed_real.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
   {
-    "id": "winch-elsaeed",
-    "section": "winch",
-    "title": "ونش السعيد للإنقاذ السريع",
-    "titleEn": "Elsaeed Rescue Winch",
-    "url": "https://elsaeedwinch.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-euromotorshub-2025-12-16-04_13_04-1-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-elghalaba",
+    section: "winch",
+    title: "ونش الغلابة لإنقاذ السيارات",
+    titleEn: "Winch El Ghalaba",
+    url: "https://elsaeedwinch.com/",
+    image: getAssetUrl("/assets/images/winch_rabie_real.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
   {
-    "id": "winch-magdy",
-    "section": "winch",
-    "title": "ونش مجدي الحربي",
-    "titleEn": "Magdy Elharby Winch",
-    "url": "https://winchmagdyelharby.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-kaya-eg-2025-12-16-04_12_41-1-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-mostashar",
+    section: "winch",
+    title: "ونش إنقاذ المستشار",
+    titleEn: "El Mostashar Winch",
+    url: "https://winch-enqaz.com/",
+    image: getAssetUrl("/assets/images/winch_mostashar_real.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
   {
-    "id": "winch-rabie",
-    "section": "winch",
-    "title": "ونش ربيع الهرم وأكتوبر",
-    "titleEn": "Winch Rabie",
-    "url": "https://winch-rabie.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-360thru-2025-12-16-04_13_25-1-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-saeed-walaa",
+    section: "winch",
+    title: "ونش سعيد ولعة للإنقاذ",
+    titleEn: "Saeed Walaa Winch",
+    url: "https://winch-enqaz.com/",
+    image: getAssetUrl("/assets/images/winch_rabie_real2.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
   {
-    "id": "winch-shorouk",
-    "section": "winch",
-    "title": "ونش الشروق والتجمع",
-    "titleEn": "Winch Shorouk",
-    "url": "https://winch-shorouk.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-f-g-studio-2025-12-14-03_50_34-min-min-scaled.webp",
-    "country": "مصر 🇪🇬"
+    id: "winch-alisoker",
+    section: "winch",
+    title: "ونش علي سكر لإنقاذ السيارات",
+    titleEn: "Ali Soker Winch",
+    url: "https://alisokerwinch.com/",
+    image: getAssetUrl("/assets/images/winch_alisoker_real.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
   },
+  {
+    id: "winch-shorouk",
+    section: "winch",
+    title: "ونش الشروق والتجمع",
+    titleEn: "El Shorouk Winch",
+    url: "https://wenshenqazz.com/",
+    image: getAssetUrl("/assets/images/winch_shorouk_real.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  // ── البيت اللامع والمجال الأمن ──
+  {
+    id: "albayt-ellam3",
+    section: "companies",
+    title: "شركة البيت اللامع بحفر الباطن",
+    titleEn: "Al Bayt El Lam3 KSA",
+    url: "https://albayt-ellam3.com/",
+    image: "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-qf-filters-2025-12-16-04_14_49-1-scaled.webp",
+    country: "السعودية 🇸🇦",
+    isFlagship: true
+  },
+  {
+    id: "almajal-safety",
+    section: "companies",
+    title: "مؤسسة المجال الأمن للسلامة ومكافحة الحريق",
+    titleEn: "Almajal Safety & Fire Systems",
+    url: "https://almajal-safety.com/",
+    image: getAssetUrl("/assets/images/almajal_hero.webp"),
+    country: "السعودية 🇸🇦",
+    isFlagship: true
+  },
+  // ── مشاريع البورتفوليو القديم ──
+  {
+    id: "old-modir-syana",
+    section: "companies",
+    title: "موقع مدير الصيانة المعتمد",
+    titleEn: "Certified Maintenance Platform",
+    url: "https://mustafaabdelsalam49-arch.github.io/project-1-/index.html",
+    image: getAssetUrl("/assets/images/modir_syana_preview.webp"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-am-systems",
+    section: "systems",
+    title: "منصة برامج الويندوز المكتبية والأنظمة",
+    titleEn: "AM Windows Systems & POS",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/studio-mockup.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-round-ksa",
+    section: "tourism",
+    title: "حملة راوند السعودية للسياحة",
+    titleEn: "Round KSA Travel Campaign",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/campaign_round_ksa_1.jpg"),
+    country: "السعودية 🇸🇦",
+    isFlagship: true
+  },
+  {
+    id: "old-mirage-hills",
+    section: "realestate",
+    title: "كمبوند ميراج هيلز الفاخر",
+    titleEn: "Mirage Hills Compound",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/campaign_mirage_hills_1.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-spiro-spathis",
+    section: "ecommerce",
+    title: "استراتيجية نمو سبيرو سباتس",
+    titleEn: "Spiro Spathis Growth Campaign",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/campaign_spiro_spathis_clean.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-kulud-pharmacy",
+    section: "medical",
+    title: "حملة تطبيق صيدليات خلود",
+    titleEn: "Kulud Pharmacy App",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/campaign_kulud_1.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-labeeb-dining",
+    section: "ecommerce",
+    title: "حملة مطعم لبيب اللبناني",
+    titleEn: "Labeeb Lebanese Dining",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/campaign_labeeb_1.png"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-balligho-quran",
+    section: "courses",
+    title: "بَلِّغُوا عَنِّي وَلَوْ آيَة",
+    titleEn: "Balligho Quran 3D Reels",
+    url: "https://www.facebook.com/profile.php?id=61579408292383",
+    image: getAssetUrl("/assets/images/balligho_quran_gold_coin.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-ai-videos",
+    section: "systems",
+    title: "استوديو الفيديوهات بالذكاء الاصطناعي 4K",
+    titleEn: "AM AI 4K Video Studio",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/poster_haduta_1.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  },
+  {
+    id: "old-cyber-defense",
+    section: "systems",
+    title: "تأمين المواقع والأمن السيبراني",
+    titleEn: "Cyber Defense & WAF",
+    url: "https://wa.me/201098174992",
+    image: getAssetUrl("/assets/images/cyber-command-center.jpg"),
+    country: "مصر 🇪🇬",
+    isFlagship: true
+  }
+];
+
+// 2. EXISTING ENTERPRISE PROJECTS (SORTED: KSA -> UAE/DUBAI -> EGYPT)
+const rawEnterpriseProjects = [
   {
     "id": "elkady-auto",
     "section": "winch",
@@ -124,15 +269,6 @@ export const enterpriseProjects = [
     "titleEn": "Oud Al-Andalus Fragrances",
     "url": "https://oud-andalus.sa/",
     "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-elitehousespa-sa-2025-12-16-04_16_11-1-scaled.webp",
-    "country": "السعودية 🇸🇦"
-  },
-  {
-    "id": "albayt-ellam3",
-    "section": "companies",
-    "title": "شركة البيت اللامع بحفر الباطن",
-    "titleEn": "Al Bayt El Lam3 KSA",
-    "url": "https://albayt-ellam3.com/",
-    "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-qf-filters-2025-12-16-04_14_49-1-scaled.webp",
     "country": "السعودية 🇸🇦"
   },
   {
@@ -826,6 +962,31 @@ export const enterpriseProjects = [
     "titleEn": "falcon",
     "url": "https://falconacademyuae.com/",
     "image": "https://abdallah-mohamed.dev/wp-content/uploads/2025/12/screencapture-falconacademyuae-2025-12-17-05_06_53-1.webp",
-    "country": "مصر 🇪🇬"
+    "country": "الإمارات 🇦🇪"
   }
+];
+
+function getCountryRank(item) {
+  const c = (item.country || '').toLowerCase();
+  const u = (item.url || '').toLowerCase();
+  if (c.includes('سعود') || u.includes('.sa')) return 1; // السعودية أولاً
+  if (c.includes('إمارات') || c.includes('دبي') || u.includes('.ae') || u.includes('uae') || u.includes('dubai')) return 2; // دبي والإمارات ثانياً
+  return 3; // مصر في الآخر
+}
+
+const normalizedOtherProjects = rawEnterpriseProjects.map((item) => {
+  const u = (item.url || '').toLowerCase();
+  if (u.includes('.ae') || u.includes('uae') || u.includes('dubai')) {
+    return { ...item, country: 'الإمارات 🇦🇪' };
+  }
+  return item;
+});
+
+const sortedOtherProjects = [...normalizedOtherProjects].sort(
+  (a, b) => getCountryRank(a) - getCountryRank(b)
+);
+
+export const enterpriseProjects = [
+  ...ourFlagshipProjects,
+  ...sortedOtherProjects
 ];
