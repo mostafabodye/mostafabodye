@@ -684,7 +684,7 @@
 
 /* SCROLL SPACER FOR GSAP SCROLLTRIGGER ENGINE */
 .wfs-scroll-spacer {
-  height: 550vh;
+  height: 380vh;
   position: relative;
   z-index: 50;
   pointer-events: none;

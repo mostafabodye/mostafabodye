@@ -3,24 +3,25 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { getAssetUrl } from '../utils/assets';
-import { MessageSquare, ArrowDown, Sparkles, CheckCircle2, Terminal } from 'lucide-react';
+import { MessageSquare, ArrowDown, Sparkles, CheckCircle2, Terminal, Power } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-// Live mini-marquee strips inside the Laptop screen
+// Live mini-marquee strips inside the Laptop screen — 100% REAL & VERIFIED IMAGES!
 const LAPTOP_STRIPS = {
   strip1: [
-    { title: 'أوناش أولاد حجازي', img: getAssetUrl('/assets/images/winch_mostashar_real.png'), badge: 'أوناش 🇪🇬' },
-    { title: 'ونش السعيد السريع', img: getAssetUrl('/assets/images/winch_elsaeed_real.png'), badge: 'طوارئ 24/7' },
-    { title: 'ونش علي سكر', img: getAssetUrl('/assets/images/winch_alisoker_real.jpg'), badge: 'إنقاذ سريع' },
-    { title: 'ونش ربيع والغلابة', img: getAssetUrl('/assets/images/winch_rabie_real.jpg'), badge: 'أكتوبر والهرم' },
-    { title: 'ونش الشروق', img: getAssetUrl('/assets/images/winch_shorouk_real.jpg'), badge: 'طريق السويس' }
+    { title: 'ونش أولاد حجازي', img: getAssetUrl('/assets/images/clients/winch-awlad-hegazy-og.webp'), badge: 'أولاد حجازي' },
+    { title: 'ونش السعيد طه', img: getAssetUrl('/assets/images/clients/winch-elsaeed.webp'), badge: 'طوارئ 24/7' },
+    { title: 'ونش الغلابة', img: getAssetUrl('/assets/images/clients/winch-elgalaba.jpg'), badge: 'الإنقاذ السريع' },
+    { title: 'ونش المستشار', img: getAssetUrl('/assets/images/winch_mostashar_real.png'), badge: 'winch-enqaz' },
+    { title: 'ونش مجدي الحربي', img: getAssetUrl('/assets/images/clients/winch-magdy.jpg'), badge: 'طريق السويس' }
   ],
   strip2: [
-    { title: 'البيت اللامع (السعودية)', img: getAssetUrl('/assets/images/campaign_round_ksa_1.jpg'), badge: 'حفر الباطن 🇸🇦' },
+    { title: 'البيت اللامع (السعودية)', img: getAssetUrl('/assets/images/clients/albayt-ellam3.jpg'), badge: 'حفر الباطن 🇸🇦' },
     { title: 'المجال للأمن والسلامة', img: getAssetUrl('/assets/images/almajal_hero.webp'), badge: 'مكافحة الحريق' },
-    { title: 'مدير الصيانة المعتمد', img: getAssetUrl('/assets/images/modir_syana_preview.webp'), badge: 'صيانة منزلية' },
-    { title: 'سبيرو سباتس', img: getAssetUrl('/assets/images/campaign_spiro_spathis_clean.png'), badge: 'ROAS 18.7x' }
+    { title: 'ونش راشد', img: getAssetUrl('/assets/images/clients/winch-rashed.jpg'), badge: '24 ساعة' },
+    { title: 'ونش علي سكر', img: getAssetUrl('/assets/images/clients/winch-alisoker.jpg'), badge: 'إنقاذ VIP' },
+    { title: 'مدير الصيانة المعتمد', img: getAssetUrl('/assets/images/modir_syana_preview.webp'), badge: 'صيانة منزلية' }
   ]
 };
 
@@ -41,7 +42,7 @@ const FLOATING_CODE_LINES = [
     { text: ';', color: '#94a3b8' }
   ],
   [
-    { text: '<WinchFleet ', color: '#38bdf8' },
+    { text: '<EnterpriseApp ', color: '#38bdf8' },
     { text: 'live', color: '#fbbf24' },
     { text: '={true} ', color: '#34d399' },
     { text: '/>', color: '#38bdf8' }
@@ -80,7 +81,7 @@ const FLOATING_CODE_LINES = [
   ],
   [
     { text: 'return ', color: '#c084fc' },
-    { text: '<EnterprisePortal ', color: '#38bdf8' },
+    { text: '<WebPlatform ', color: '#38bdf8' },
     { text: 'responsive="100%" />', color: '#fbbf24' }
   ],
   [
@@ -96,6 +97,99 @@ const FLOATING_CODE_LINES = [
   ]
 ];
 
+// Full Realistic MacBook Pro Keyboard Rows
+const KB_ROWS = [
+  [
+    { label: 'esc', w: 'flex-[1.35]', small: true },
+    { label: 'F1', w: 'flex-1', small: true },
+    { label: 'F2', w: 'flex-1', small: true },
+    { label: 'F3', w: 'flex-1', small: true },
+    { label: 'F4', w: 'flex-1', small: true },
+    { label: 'F5', w: 'flex-1', small: true },
+    { label: 'F6', w: 'flex-1', small: true },
+    { label: 'F7', w: 'flex-1', small: true },
+    { label: 'F8', w: 'flex-1', small: true },
+    { label: 'F9', w: 'flex-1', small: true },
+    { label: 'F10', w: 'flex-1', small: true },
+    { label: 'F11', w: 'flex-1', small: true },
+    { label: 'F12', w: 'flex-1', small: true },
+    { label: 'pwr', w: 'flex-[1.15]', icon: true }
+  ],
+  [
+    { label: '~', sub: '`', w: 'flex-1' },
+    { label: '1', w: 'flex-1' },
+    { label: '2', w: 'flex-1' },
+    { label: '3', w: 'flex-1' },
+    { label: '4', w: 'flex-1' },
+    { label: '5', w: 'flex-1' },
+    { label: '6', w: 'flex-1' },
+    { label: '7', w: 'flex-1' },
+    { label: '8', w: 'flex-1' },
+    { label: '9', w: 'flex-1' },
+    { label: '0', w: 'flex-1' },
+    { label: '-', w: 'flex-1' },
+    { label: '=', w: 'flex-1' },
+    { label: 'delete', w: 'flex-[1.6]', small: true, align: 'right' }
+  ],
+  [
+    { label: 'tab', w: 'flex-[1.55]', small: true, align: 'left' },
+    { label: 'Q', w: 'flex-1' },
+    { label: 'W', w: 'flex-1' },
+    { label: 'E', w: 'flex-1' },
+    { label: 'R', w: 'flex-1' },
+    { label: 'T', w: 'flex-1' },
+    { label: 'Y', w: 'flex-1' },
+    { label: 'U', w: 'flex-1' },
+    { label: 'I', w: 'flex-1' },
+    { label: 'O', w: 'flex-1' },
+    { label: 'P', w: 'flex-1' },
+    { label: '[', w: 'flex-1' },
+    { label: ']', w: 'flex-1' },
+    { label: '\\', w: 'flex-1' }
+  ],
+  [
+    { label: 'caps', w: 'flex-[1.8]', small: true, align: 'left' },
+    { label: 'A', w: 'flex-1' },
+    { label: 'S', w: 'flex-1' },
+    { label: 'D', w: 'flex-1' },
+    { label: 'F', w: 'flex-1' },
+    { label: 'G', w: 'flex-1' },
+    { label: 'H', w: 'flex-1' },
+    { label: 'J', w: 'flex-1' },
+    { label: 'K', w: 'flex-1' },
+    { label: 'L', w: 'flex-1' },
+    { label: ';', w: 'flex-1' },
+    { label: "'", w: 'flex-1' },
+    { label: 'return', w: 'flex-[1.8]', small: true, align: 'right', accent: true }
+  ],
+  [
+    { label: 'shift', w: 'flex-[2.25]', small: true, align: 'left' },
+    { label: 'Z', w: 'flex-1' },
+    { label: 'X', w: 'flex-1' },
+    { label: 'C', w: 'flex-1' },
+    { label: 'V', w: 'flex-1' },
+    { label: 'B', w: 'flex-1' },
+    { label: 'N', w: 'flex-1' },
+    { label: 'M', w: 'flex-1' },
+    { label: ',', w: 'flex-1' },
+    { label: '.', w: 'flex-1' },
+    { label: '/', w: 'flex-1' },
+    { label: 'shift', w: 'flex-[2.25]', small: true, align: 'right' }
+  ],
+  [
+    { label: 'fn', w: 'flex-1', small: true },
+    { label: 'ctrl', w: 'flex-1', small: true },
+    { label: 'opt', w: 'flex-1', small: true },
+    { label: '⌘', w: 'flex-[1.25]' },
+    { label: 'AM MARKETING', w: 'flex-[5.2]', spacebar: true },
+    { label: '⌘', w: 'flex-[1.25]' },
+    { label: 'opt', w: 'flex-1', small: true },
+    { label: '←', w: 'flex-[0.85]', arrow: true },
+    { label: '↕', w: 'flex-[0.85]', arrow: true },
+    { label: '→', w: 'flex-[0.85]', arrow: true }
+  ]
+];
+
 export default function Cinematic3DHero({ onExploreProjects }) {
   const containerRef = useRef(null);
   const glContainerRef = useRef(null);
@@ -103,6 +197,15 @@ export default function Cinematic3DHero({ onExploreProjects }) {
 
   const [scrollProgress, setScrollProgress] = useState(0);
   const [isMarqueeHovered, setIsMarqueeHovered] = useState(false);
+  const [activeKeyPulse, setActiveKeyPulse] = useState(0);
+
+  // Subtle keyboard backlit ripple animation
+  useEffect(() => {
+    const id = setInterval(() => {
+      setActiveKeyPulse((k) => (k + 1) % 14);
+    }, 380);
+    return () => clearInterval(id);
+  }, []);
 
   // Draw pure glowing syntax-highlighted programming code text (NO box/square background!)
   const createCodeLineTexture = (tokens) => {
@@ -140,10 +243,10 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     if (!glContainer || !spacer) return;
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x060712, 0.022);
+    scene.fog = new THREE.FogExp2(0x05060f, 0.025);
 
     const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, 0.1, 120);
-    camera.position.set(0, 0.6, 10);
+    camera.position.set(0, 0.5, 10);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     renderer.setSize(window.innerWidth, window.innerHeight);
@@ -151,9 +254,9 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     glContainer.innerHTML = '';
     glContainer.appendChild(renderer.domElement);
 
-    // Lights
+    // Ambient & accent lighting
     scene.add(new THREE.AmbientLight(0xffffff, 0.55));
-    const goldLight = new THREE.DirectionalLight(0xffbd59, 2.0);
+    const goldLight = new THREE.DirectionalLight(0xffbd59, 1.8);
     goldLight.position.set(5, 8, 6);
     scene.add(goldLight);
 
@@ -161,23 +264,23 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     cyanLight.position.set(-4, 2, -6);
     scene.add(cyanLight);
 
-    const purpleLight = new THREE.PointLight(0xa855f7, 2.5, 35);
-    purpleLight.position.set(4, 2, -20);
+    const purpleLight = new THREE.PointLight(0xa855f7, 2.4, 30);
+    purpleLight.position.set(4, 2, -16);
     scene.add(purpleLight);
 
-    // 1. GLOWING 3D PORTAL BOX (WE FLY STRAIGHT INSIDE IT ON SCROLL!)
+    // 1. GLOWING 3D PORTAL CUBE (NO empty Three.js laptop box peeking behind!)
     const portalGroup = new THREE.Group();
-    portalGroup.position.set(0, 0.4, -4);
+    portalGroup.position.set(0, 0.4, -3);
 
     const portalEdges = new THREE.LineSegments(
       new THREE.EdgesGeometry(new THREE.BoxGeometry(5.6, 3.8, 5.6)),
-      new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.75 })
+      new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.78 })
     );
     portalGroup.add(portalEdges);
 
     const innerEdges = new THREE.LineSegments(
-      new THREE.EdgesGeometry(new THREE.BoxGeometry(4.4, 2.9, 4.4)),
-      new THREE.LineBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.55 })
+      new THREE.EdgesGeometry(new THREE.BoxGeometry(4.3, 2.8, 4.3)),
+      new THREE.LineBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.6 })
     );
     portalGroup.add(innerEdges);
 
@@ -193,26 +296,26 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     portalGroup.add(portalGlass);
     scene.add(portalGroup);
 
-    // 2. FLOATING PROGRAMMING CODE LINES (NO BOXES!)
+    // 2. PURE FLOATING SYNTAX-HIGHLIGHTED PROGRAMMING CODE LINES (NO BOXES!)
     const codeParticles = [];
-    for (let i = 0; i < 24; i++) {
+    for (let i = 0; i < 28; i++) {
       const tokens = FLOATING_CODE_LINES[i % FLOATING_CODE_LINES.length];
       const tex = createCodeLineTexture(tokens);
       const mat = new THREE.MeshBasicMaterial({
         map: tex,
         transparent: true,
-        opacity: 0.9,
+        opacity: 0.92,
         side: THREE.DoubleSide,
         depthWrite: false
       });
       const plane = new THREE.Mesh(new THREE.PlaneGeometry(4.8, 0.54), mat);
       plane.position.set(
-        (Math.random() - 0.5) * 11,
-        -3.5 + Math.random() * 8,
+        (Math.random() - 0.5) * 12,
+        -3.8 + Math.random() * 8.5,
         4 - Math.random() * 24
       );
       plane.userData = {
-        speedY: 0.012 + Math.random() * 0.018,
+        speedY: 0.012 + Math.random() * 0.02,
         baseX: plane.position.x,
         phase: Math.random() * Math.PI * 2
       };
@@ -220,45 +323,12 @@ export default function Cinematic3DHero({ onExploreProjects }) {
       scene.add(plane);
     }
 
-    // 3. 3D LAPTOP INSIDE THE PORTAL (z = -22)
-    const laptopGroup = new THREE.Group();
-    laptopGroup.position.set(0, -0.8, -22);
-
-    const lapBase = new THREE.Mesh(
-      new THREE.BoxGeometry(6.8, 0.22, 4.4),
-      new THREE.MeshStandardMaterial({ color: 0x111827, metalness: 0.85, roughness: 0.2 })
-    );
-    laptopGroup.add(lapBase);
-
-    const kbPad = new THREE.Mesh(
-      new THREE.PlaneGeometry(5.6, 2.2),
-      new THREE.MeshBasicMaterial({ color: 0x1e1b4b })
-    );
-    kbPad.rotation.x = -Math.PI / 2;
-    kbPad.position.set(0, 0.12, -0.3);
-    laptopGroup.add(kbPad);
-
-    const screenPiv = new THREE.Group();
-    screenPiv.position.set(0, 0.12, -2.15);
-
-    const sBack = new THREE.Mesh(
-      new THREE.BoxGeometry(6.8, 4.3, 0.12),
-      new THREE.MeshStandardMaterial({ color: 0x0f172a, metalness: 0.85, roughness: 0.2 })
-    );
-    sBack.position.set(0, 2.15, 0);
-    screenPiv.add(sBack);
-
-    const screenBorder = new THREE.LineSegments(
-      new THREE.EdgesGeometry(new THREE.BoxGeometry(6.65, 4.15, 0.14)),
-      new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.85 })
-    );
-    screenBorder.position.set(0, 2.15, 0);
-    screenPiv.add(screenBorder);
-
-    // Start closed, opens smoothly as we enter the box
-    screenPiv.rotation.x = -Math.PI / 2;
-    laptopGroup.add(screenPiv);
-    scene.add(laptopGroup);
+    // Subtle deep horizon perspective grid
+    const grid = new THREE.GridHelper(60, 40, 0x0284c7, 0x1e293b);
+    grid.position.y = -4.2;
+    grid.material.opacity = 0.25;
+    grid.material.transparent = true;
+    scene.add(grid);
 
     // Animation loop
     const clock = new THREE.Clock();
@@ -269,15 +339,15 @@ export default function Cinematic3DHero({ onExploreProjects }) {
       const t = clock.getElapsedTime();
 
       portalGroup.rotation.y = Math.sin(t * 0.4) * 0.12;
-      innerEdges.rotation.y = -t * 0.25;
+      innerEdges.rotation.y = -t * 0.28;
       innerEdges.rotation.z = Math.sin(t * 0.3) * 0.08;
 
       codeParticles.forEach((p) => {
         p.position.y += p.userData.speedY;
-        p.position.x = p.userData.baseX + Math.sin(t * 1.2 + p.userData.phase) * 0.25;
+        p.position.x = p.userData.baseX + Math.sin(t * 1.1 + p.userData.phase) * 0.24;
         if (p.position.y > 5.5) {
           p.position.y = -4.2;
-          p.position.x = (Math.random() - 0.5) * 11;
+          p.position.x = (Math.random() - 0.5) * 12;
           p.userData.baseX = p.position.x;
         }
       });
@@ -286,7 +356,7 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     }
     animate();
 
-    // GSAP ScrollTrigger — Fly STRAIGHT INSIDE the 3D Box to the opening Laptop!
+    // GSAP ScrollTrigger — Fly straight INTO the 3D Portal Cube!
     const mm = gsap.matchMedia();
     mm.add(
       {
@@ -295,59 +365,50 @@ export default function Cinematic3DHero({ onExploreProjects }) {
       },
       (context) => {
         const { isMobile } = context.conditions;
-        camera.position.set(0, 0.6, isMobile ? 12 : 9.5);
+        camera.position.set(0, 0.5, isMobile ? 12 : 9.5);
 
         const tl = gsap.timeline({
           scrollTrigger: {
             trigger: spacer,
             start: 'top top',
             end: 'bottom bottom',
-            scrub: 0.8,
+            scrub: 0.75,
             onUpdate: (self) => {
               setScrollProgress(self.progress);
             }
           }
         });
 
-        // Step 1 (0 -> 0.4): Camera enters directly INSIDE the 3D Box
+        // Fly straight THROUGH the center of the glowing 3D cube
         tl.to(camera.position, {
-          z: -6,
-          y: 0.45,
-          duration: 4,
+          z: -12,
+          y: 0.4,
+          duration: 5,
           ease: 'power1.inOut'
-        }).to(
-          portalGroup.scale,
-          {
-            x: 1.5,
-            y: 1.5,
-            z: 1.5,
-            duration: 4,
-            ease: 'power1.inOut'
-          },
-          '<'
-        );
-
-        // Step 2 (0.4 -> 0.75): Inside the portal, arrive in front of the 3D Laptop & open its lid
-        tl.to(camera.position, {
-          z: isMobile ? -15.5 : -16.8,
-          y: 0.8,
-          duration: 3.5,
-          ease: 'power2.out'
-        }).to(
-          screenPiv.rotation,
-          {
-            x: -0.04,
-            duration: 2.5,
-            ease: 'power2.out'
-          },
-          '-=2.5'
-        );
-
-        // Step 3 (0.75 -> 1.0): Hold laptop open so user sees our Start Screen, then glide into Projects
-        tl.to(camera.position, {
-          z: isMobile ? -16.2 : -17.4,
-          duration: 2.5
-        });
+        })
+          .to(
+            portalGroup.scale,
+            {
+              x: 2.3,
+              y: 2.3,
+              z: 2.3,
+              duration: 5,
+              ease: 'power1.inOut'
+            },
+            '<'
+          )
+          .to(
+            portalEdges.material,
+            {
+              opacity: 0.12,
+              duration: 2.5
+            },
+            '-=2.0'
+          )
+          .to(camera.position, {
+            z: -16,
+            duration: 5
+          });
       }
     );
 
@@ -378,16 +439,21 @@ export default function Cinematic3DHero({ onExploreProjects }) {
     }
   };
 
-  // Stage visibility calculations
-  const stage1Opacity = Math.max(0, 1 - scrollProgress * 4.5);
-  const stage2Opacity = scrollProgress > 0.16 && scrollProgress < 0.48
-    ? Math.sin(((scrollProgress - 0.16) / 0.32) * Math.PI)
+  // Smooth stage timing
+  const stage1Opacity = Math.max(0, 1 - scrollProgress * 5.0);
+  const stage2Opacity = scrollProgress > 0.15 && scrollProgress < 0.42
+    ? Math.sin(((scrollProgress - 0.15) / 0.27) * Math.PI)
     : 0;
 
-  // Laptop Screen opens between progress 0.44 and 0.65 and stays open inside the 3D laptop bezel
-  const laptopOpenRatio = Math.max(0, Math.min(1, (scrollProgress - 0.44) / 0.22));
-  const showLaptopScreen = scrollProgress > 0.44;
+  // Complete Realistic 3D Laptop enters at 0.36, lid hinges open smoothly from -86deg to 0deg between 0.40 and 0.68!
+  const laptopEnterRatio = Math.max(0, Math.min(1, (scrollProgress - 0.36) / 0.12));
+  const lidOpenRatio = Math.max(0, Math.min(1, (scrollProgress - 0.42) / 0.24));
+  const screenGlowRatio = Math.max(0, Math.min(1, (scrollProgress - 0.48) / 0.18));
+  const showLaptop = scrollProgress > 0.36;
   const heroFadeOut = scrollProgress > 0.94 ? Math.max(0, 1 - (scrollProgress - 0.94) / 0.06) : 1;
+
+  // Hinge angle: starts almost closed flat over the keyboard (-86deg), smoothly swings open to upright (-2deg)
+  const lidAngleDeg = -86 + lidOpenRatio * 84;
 
   return (
     <div ref={containerRef} className="relative w-full">
@@ -395,10 +461,10 @@ export default function Cinematic3DHero({ onExploreProjects }) {
       <div className="wfs-fixed-background" style={{ opacity: heroFadeOut }}>
         <div id="canvas-container" ref={glContainerRef} />
 
-        {/* STAGE 1: ENTRANCE OVERLAY */}
+        {/* STAGE 1: ENTRANCE */}
         <div className="wfs-ui-layer pointer-events-none" style={{ opacity: stage1Opacity }}>
           <div className="text-center px-4 max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-950/80 border border-cyan-500/50 text-amber-400 text-xs font-black tracking-widest uppercase mb-4 shadow-[0_0_25px_rgba(6,182,212,0.25)]">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-950/85 border border-cyan-500/50 text-amber-400 text-xs font-black tracking-widest uppercase mb-4 shadow-[0_0_25px_rgba(6,182,212,0.25)]">
               <Terminal size={14} className="text-cyan-400" />
               <span>AM MARKETING • FULL STACK &amp; SYSTEMS</span>
             </div>
@@ -406,12 +472,12 @@ export default function Cinematic3DHero({ onExploreProjects }) {
               CODE • WEBSITES • SYSTEMS
             </h1>
             <p className="text-cyan-300 text-xs sm:text-base font-cairo font-bold">
-              انزل بالسكرول للدخول داخل المنظومة وفتح اللابتوب واستعراض البداية والمشاريع ↓
+              انزل بالسكرول للدخول داخل البوابة وفتح اللابتوب واستعراض البداية والمشاريع ↓
             </p>
           </div>
         </div>
 
-        {/* STAGE 2: ENTERING INSIDE THE BOX */}
+        {/* STAGE 2: FLYING INSIDE THE 3D CODE PORTAL */}
         <div className="wfs-ui-layer pointer-events-none" style={{ opacity: stage2Opacity }}>
           <div className="text-center px-4">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/50 text-amber-300 text-xs font-black tracking-widest uppercase mb-3">
@@ -419,142 +485,314 @@ export default function Cinematic3DHero({ onExploreProjects }) {
               <span>ENTERING THE 3D WORKSPACE</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-black text-white">
-              جاري الدخول وفتح شاشة البداية...
+              جاري الدخول وفتح اللابتوب...
             </h2>
           </div>
         </div>
 
-        {/* STAGE 3: OUR START SCREEN INSIDE THE OPENING 3D LAPTOP SCREEN */}
-        {showLaptopScreen && (
+        {/* STAGE 3: ONE UNIFIED HYPER-REALISTIC 3D MACBOOK PRO LAPTOP (HINGED LID + REAL 74-KEY BACKLIT KEYBOARD + TRACKPAD) */}
+        {showLaptop && (
           <div
-            className="fixed inset-0 z-20 flex items-center justify-center p-3 sm:p-6 pt-16 pointer-events-none"
+            className="fixed inset-0 z-20 flex flex-col items-center justify-center px-2 sm:px-6 pt-14 pb-4 pointer-events-none"
             style={{
-              opacity: laptopOpenRatio,
-              perspective: '1400px'
+              opacity: laptopEnterRatio,
+              background: `radial-gradient(ellipse at center, rgba(14,165,233,${0.12 * lidOpenRatio}) 0%, rgba(5,6,15,${0.72 * laptopEnterRatio}) 72%)`
             }}
           >
+            {/* Unified 3D Laptop Wrapper */}
             <div
-              className="w-full max-w-5xl rounded-2xl sm:rounded-3xl bg-[#070913]/95 border-[3px] border-cyan-400/60 shadow-[0_0_70px_rgba(6,182,212,0.35)] overflow-hidden pointer-events-auto transition-transform duration-150"
+              className="w-full max-w-[920px] flex flex-col items-center pointer-events-auto"
               style={{
-                transformOrigin: 'bottom center',
-                transform: `rotateX(${(1 - laptopOpenRatio) * 75}deg) scale(${0.86 + laptopOpenRatio * 0.14})`
+                transform: `scale(${0.72 + laptopEnterRatio * 0.28})`,
+                transition: 'transform 0.08s linear'
               }}
             >
-              {/* Laptop Screen Top Bezel Bar */}
-              <div className="flex items-center justify-between px-4 py-2 bg-slate-950 border-b border-slate-800/90 text-[11px]">
-                <div className="flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
-                  <span className="ml-2 font-mono text-cyan-300 font-bold hidden sm:inline">
-                    abdel-salam://am-marketing-os
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 text-amber-300 font-cairo font-bold">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>شاشة البداية المباشرة • 100% Live</span>
+              {/* ── 1. LAPTOP UPPER LID (HINGED SCREEN WITH BEZEL + WEBCAM NOTCH) ── */}
+              <div
+                className="w-[92%] sm:w-[86%] relative z-20"
+                style={{
+                  perspective: '1800px'
+                }}
+              >
+                <div
+                  className="relative rounded-t-[18px] sm:rounded-t-[22px] rounded-b-[4px] p-[6px] sm:p-[10px] pb-[14px] sm:pb-[18px]"
+                  style={{
+                    transformOrigin: 'bottom center',
+                    transform: `rotateX(${lidAngleDeg}deg)`,
+                    background: 'linear-gradient(160deg, #334155 0%, #111827 18%, #020617 100%)',
+                    boxShadow: `0 -6px 40px rgba(6,182,212,${0.25 * lidOpenRatio}), inset 0 1px 1px rgba(255,255,255,0.28), 0 0 0 1.5px rgba(148,163,184,0.35)`
+                  }}
+                >
+                  {/* Top Webcam Notch */}
+                  <div className="absolute top-[6px] sm:top-[10px] left-1/2 -translate-x-1/2 z-30 flex items-center justify-center gap-1.5 w-20 sm:w-24 h-3.5 sm:h-4 rounded-b-lg bg-[#020617] border-b border-x border-slate-800/80">
+                    <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-slate-800 ring-1 ring-slate-600/80" />
+                    <span
+                      className="w-1 h-1 rounded-full bg-emerald-400 transition-opacity duration-300"
+                      style={{ opacity: screenGlowRatio > 0.3 ? 1 : 0.2, boxShadow: '0 0 6px #34d399' }}
+                    />
+                  </div>
+
+                  {/* Actual Glossy Laptop LCD Screen */}
+                  <div
+                    dir="ltr"
+                    className="relative w-full rounded-[8px] sm:rounded-[11px] overflow-hidden bg-[#060812] border border-slate-800/90"
+                    style={{
+                      opacity: Math.max(0.08, screenGlowRatio),
+                      boxShadow: `inset 0 0 30px rgba(14,165,233,${0.18 * screenGlowRatio})`
+                    }}
+                  >
+                    {/* Subtle OS Top Menu Bar */}
+                    <div className="flex items-center justify-between px-3 sm:px-4 py-1.5 bg-slate-950/95 border-b border-slate-800/90 text-[10px] sm:text-[11px]">
+                      <div className="flex items-center gap-1.5">
+                        <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-amber-400" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
+                        <span className="ml-2 font-mono text-cyan-300 font-bold hidden sm:inline">
+                          abdel-salam://am-marketing-os
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2 text-amber-300 font-cairo font-bold">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                        <span>Live Studio • 100%</span>
+                      </div>
+                    </div>
+
+                    {/* Screen Main Content */}
+                    <div className="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4 p-3 sm:p-5 bg-[radial-gradient(circle_at_top_left,rgba(56,189,248,0.12),transparent_55%)]">
+                      {/* Profile & Skills Column (7 cols) */}
+                      <div dir="rtl" className="md:col-span-7 flex flex-col justify-center space-y-2.5 sm:space-y-3">
+                        <div className="flex items-center gap-3">
+                          {/* Crisp 3D AM Marketing Logo */}
+                          <div className="relative w-14 h-14 sm:w-20 sm:h-20 shrink-0">
+                            <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-amber-400 via-cyan-400 to-purple-500 opacity-75 blur-[3px]" />
+                            <img
+                              src={getAssetUrl('/assets/images/am_marketing_3d_logo.jpg')}
+                              alt="AM Marketing"
+                              className="relative w-full h-full rounded-xl object-cover border-2 border-amber-400/80 shadow-xl"
+                            />
+                            <div className="absolute -bottom-1 -right-1 bg-emerald-500 text-slate-950 p-0.5 rounded-full border-2 border-slate-950">
+                              <CheckCircle2 size={12} />
+                            </div>
+                          </div>
+
+                          <div className="text-right">
+                            <div className="text-[9px] sm:text-[11px] font-mono font-black text-amber-400 uppercase tracking-wider">
+                              FULL STACK DEVELOPER • WORDPRESS • SHOPIFY • SALLA
+                            </div>
+                            <h2 className="text-base sm:text-xl font-black text-white leading-tight mt-0.5">
+                              عبد السلام | AM Marketing
+                            </h2>
+                            <p className="text-slate-300 text-[11px] sm:text-xs font-cairo mt-0.5 leading-snug">
+                              تصميم وبرمجة المواقع المتكاملة، المتاجر الإلكترونية، أنظمة الشركات، وإدارة الحملات الإعلانية.
+                            </p>
+                          </div>
+                        </div>
+
+                        {/* Tech Stack Pills */}
+                        <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
+                          {[
+                            'React',
+                            'WordPress',
+                            'Shopify',
+                            'Salla 🇸🇦',
+                            'WooCommerce',
+                            'Three.js',
+                            'PHP',
+                            'Custom Themes',
+                            'Custom Plugins',
+                            'Google Ads'
+                          ].map((skill) => (
+                            <div
+                              key={skill}
+                              className="px-1.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/70 hover:border-amber-400/70 text-center text-[9px] sm:text-[10px] font-bold text-slate-200 transition"
+                            >
+                              {skill}
+                            </div>
+                          ))}
+                        </div>
+
+                        {/* Action Buttons */}
+                        <div className="flex flex-wrap items-center gap-2 pt-0.5">
+                          <button
+                            type="button"
+                            onClick={handleScrollToProjects}
+                            className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 text-slate-950 font-black text-[11px] sm:text-xs flex items-center gap-1.5 shadow-lg shadow-amber-500/25 cursor-pointer transition"
+                          >
+                            <span>MY PROJECTS • تصفح المشاريع</span>
+                            <ArrowDown size={13} />
+                          </button>
+                          <a
+                            href="https://wa.me/201098174992"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-cyan-500/40 text-white font-bold text-[11px] sm:text-xs flex items-center gap-1.5 transition"
+                          >
+                            <MessageSquare size={13} className="text-emerald-400" />
+                            <span>CONTACT • 01098174992</span>
+                          </a>
+                        </div>
+                      </div>
+
+                      {/* Live Real Projects Preview Inside Laptop Screen (5 cols) */}
+                      <div
+                        className="md:col-span-5 hidden sm:block h-[185px] md:h-[225px] overflow-hidden rounded-xl bg-[#04050c] border border-slate-800 p-1.5 relative"
+                        onMouseEnter={() => setIsMarqueeHovered(true)}
+                        onMouseLeave={() => setIsMarqueeHovered(false)}
+                      >
+                        <div className="absolute top-0 left-0 right-0 h-5 bg-gradient-to-b from-[#04050c] to-transparent z-10 pointer-events-none" />
+                        <div className="absolute bottom-0 left-0 right-0 h-5 bg-gradient-to-t from-[#04050c] to-transparent z-10 pointer-events-none" />
+                        <div className="grid grid-cols-2 gap-1.5 h-full">
+                          <div className="relative overflow-hidden h-full">
+                            <div className={`marquee-strip strip-up ${isMarqueeHovered ? 'paused' : ''}`}>
+                              {[...LAPTOP_STRIPS.strip1, ...LAPTOP_STRIPS.strip1].map((p, idx) => (
+                                <LaptopCard key={`s1-${idx}`} project={p} />
+                              ))}
+                            </div>
+                          </div>
+                          <div className="relative overflow-hidden h-full">
+                            <div className={`marquee-strip strip-down ${isMarqueeHovered ? 'paused' : ''}`}>
+                              {[...LAPTOP_STRIPS.strip2, ...LAPTOP_STRIPS.strip2].map((p, idx) => (
+                                <LaptopCard key={`s2-${idx}`} project={p} />
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Subtle Bottom Screen Chin Label */}
+                  <div className="absolute bottom-[3px] sm:bottom-[4px] left-1/2 -translate-x-1/2 text-[8px] sm:text-[9px] font-mono tracking-[0.28em] text-slate-400/70 uppercase select-none">
+                    AM STUDIO PRO
+                  </div>
                 </div>
               </div>
 
-              {/* Inside Laptop Screen: Split Left (Our Profile & Skills) + Right (Live Projects Preview) */}
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 p-4 sm:p-6 bg-[radial-gradient(circle_at_top_right,rgba(56,189,248,0.08),transparent_60%)]">
-                {/* Our Start / Developer Identity (7 cols) */}
-                <div className="lg:col-span-7 flex flex-col justify-center space-y-4">
-                  <div className="flex items-center gap-4">
-                    {/* Clean 3D AM Marketing Emblem */}
-                    <div className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0">
-                      <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-amber-400 via-cyan-400 to-purple-500 opacity-75 blur-sm" />
-                      <img
-                        src={getAssetUrl('/assets/images/am_marketing_3d_logo.jpg')}
-                        alt="AM Marketing — Abdel Salam"
-                        className="relative w-full h-full rounded-2xl object-cover border-2 border-amber-400/80 shadow-2xl"
-                      />
-                      <div className="absolute -bottom-1 -right-1 bg-emerald-500 text-slate-950 p-1 rounded-full border-2 border-slate-950">
-                        <CheckCircle2 size={14} />
-                      </div>
-                    </div>
+              {/* ── 2. METALLIC CYLINDRICAL HINGE ── */}
+              <div
+                className="w-[82%] sm:w-[78%] h-[7px] sm:h-[9px] rounded-full relative z-30 -mt-[2px]"
+                style={{
+                  background: 'linear-gradient(180deg, #020617 0%, #475569 35%, #94a3b8 55%, #1e293b 100%)',
+                  boxShadow: '0 2px 6px rgba(0,0,0,0.85)'
+                }}
+              />
 
-                    <div>
-                      <div className="text-[11px] sm:text-xs font-mono font-black text-amber-400 uppercase tracking-wider">
-                        FULL STACK DEVELOPER • WORDPRESS • SHOPIFY • SALLA
-                      </div>
-                      <h2 className="text-xl sm:text-2xl font-black text-white leading-tight mt-0.5">
-                        عبد السلام | AM Marketing
-                      </h2>
-                      <p className="text-slate-300 text-xs sm:text-sm font-cairo mt-1 leading-relaxed">
-                        تصميم وبرمجة المواقع المتكاملة، المتاجر، مواقع الأوناش والشركات، وإدارة الحملات الإعلانية بأعلى عائد استثماري.
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Tech Stack Pills */}
-                  <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5 sm:gap-2">
-                    {[
-                      'React',
-                      'WordPress',
-                      'Shopify',
-                      'Salla 🇸🇦',
-                      'WooCommerce',
-                      'Three.js',
-                      'PHP',
-                      'Custom Themes',
-                      'Custom Plugins',
-                      'Google Ads'
-                    ].map((skill) => (
-                      <div
-                        key={skill}
-                        className="px-2 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700/70 hover:border-amber-400/70 text-center text-[10px] sm:text-[11px] font-bold text-slate-200 transition"
-                      >
-                        {skill}
-                      </div>
-                    ))}
-                  </div>
-
-                  {/* Action Buttons */}
-                  <div className="flex flex-wrap items-center gap-3 pt-1">
-                    <button
-                      type="button"
-                      onClick={handleScrollToProjects}
-                      className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 text-slate-950 font-black text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/25 cursor-pointer transition"
-                    >
-                      <span>MY PROJECTS • تصفح المشاريع</span>
-                      <ArrowDown size={15} />
-                    </button>
-                    <a
-                      href="https://wa.me/201098174992"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-cyan-500/40 text-white font-bold text-xs sm:text-sm flex items-center gap-2 transition"
-                    >
-                      <MessageSquare size={15} className="text-emerald-400" />
-                      <span>CONTACT ME • 01098174992</span>
-                    </a>
-                  </div>
-                </div>
-
-                {/* Live Mini Preview of Our Flagship Sites Inside Laptop (5 cols) */}
+              {/* ── 3. LOWER 3D ALUMINUM KEYBOARD DECK (FULL 74-KEY BACKLIT QWERTY + SPEAKERS + TRACKPAD) ── */}
+              <div
+                className="w-[92%] sm:w-[86%] relative z-10"
+                style={{
+                  perspective: '1050px'
+                }}
+              >
                 <div
-                  className="lg:col-span-5 hidden sm:block h-[240px] lg:h-[290px] overflow-hidden rounded-2xl bg-[#05060d] border border-slate-800 p-2 relative"
-                  onMouseEnter={() => setIsMarqueeHovered(true)}
-                  onMouseLeave={() => setIsMarqueeHovered(false)}
+                  dir="ltr"
+                  className="relative w-full rounded-t-[4px] rounded-b-[16px] sm:rounded-b-[20px] px-2.5 sm:px-5 pt-2.5 sm:pt-3.5 pb-3 sm:pb-4 border border-slate-500/40"
+                  style={{
+                    transformOrigin: 'top center',
+                    transform: 'rotateX(48deg)',
+                    transformStyle: 'preserve-3d',
+                    background: 'linear-gradient(180deg, #334155 0%, #1e293b 32%, #0f172a 100%)',
+                    boxShadow: '0 28px 60px rgba(0,0,0,0.9), inset 0 2px 2px rgba(255,255,255,0.22), inset 0 -3px 6px rgba(0,0,0,0.65)'
+                  }}
                 >
-                  <div className="absolute top-0 left-0 right-0 h-6 bg-gradient-to-b from-[#05060d] to-transparent z-10 pointer-events-none" />
-                  <div className="absolute bottom-0 left-0 right-0 h-6 bg-gradient-to-t from-[#05060d] to-transparent z-10 pointer-events-none" />
-                  <div className="grid grid-cols-2 gap-2 h-full">
-                    <div className="relative overflow-hidden h-full">
-                      <div className={`marquee-strip strip-up ${isMarqueeHovered ? 'paused' : ''}`}>
-                        {[...LAPTOP_STRIPS.strip1, ...LAPTOP_STRIPS.strip1].map((p, idx) => (
-                          <LaptopCard key={`s1-${idx}`} project={p} />
-                        ))}
-                      </div>
+                  {/* Keyboard Row Area Flanked by Stereo Speaker Grilles */}
+                  <div className="flex items-stretch gap-1.5 sm:gap-3">
+                    {/* Left Stereo Speaker Grille */}
+                    <div
+                      className="hidden sm:block w-8 md:w-11 rounded-md opacity-60 shrink-0"
+                      style={{
+                        backgroundImage: 'radial-gradient(rgba(2,6,23,0.95) 1.2px, transparent 1.2px)',
+                        backgroundSize: '4.5px 4.5px'
+                      }}
+                    />
+
+                    {/* Recessed Black Keyboard Well with All 6 Realistic Key Rows */}
+                    <div className="flex-1 rounded-lg bg-[#05070e] p-1 sm:p-1.5 border border-slate-900 shadow-[inset_0_3px_10px_rgba(0,0,0,0.95)] flex flex-col gap-[3px] sm:gap-[4px]">
+                      {KB_ROWS.map((row, rIdx) => (
+                        <div key={rIdx} className="flex items-center gap-[3px] sm:gap-[4px] w-full">
+                          {row.map((key, kIdx) => {
+                            const isLit = (kIdx + rIdx) % 14 === activeKeyPulse;
+                            return (
+                              <div
+                                key={`${rIdx}-${kIdx}`}
+                                className={`${key.w} h-[15px] sm:h-[21px] md:h-[24px] rounded-[3px] sm:rounded-[4px] flex items-center ${
+                                  key.align === 'left'
+                                    ? 'justify-start pl-1 sm:pl-1.5'
+                                    : key.align === 'right'
+                                    ? 'justify-end pr-1 sm:pr-1.5'
+                                    : 'justify-center'
+                                } select-none transition-all duration-200 hover:translate-y-[1px] hover:border-cyan-400 cursor-pointer`}
+                                style={{
+                                  background: key.accent
+                                    ? 'linear-gradient(180deg, #1e293b 0%, #0f172a 100%)'
+                                    : 'linear-gradient(180deg, #1f2937 0%, #0b0f19 100%)',
+                                  border: isLit
+                                    ? '1px solid rgba(56,189,248,0.85)'
+                                    : '1px solid rgba(71,85,105,0.55)',
+                                  boxShadow: isLit
+                                    ? '0 0 8px rgba(56,189,248,0.55), 0 2px 0 #020617, inset 0 1px 0 rgba(255,255,255,0.2)'
+                                    : '0 2px 0 #020617, inset 0 1px 0 rgba(255,255,255,0.14)'
+                                }}
+                              >
+                                {key.icon ? (
+                                  <Power size={8} className="text-slate-300" />
+                                ) : (
+                                  <span
+                                    className={`font-mono font-bold leading-none ${
+                                      key.spacebar
+                                        ? 'text-[6px] sm:text-[8px] tracking-[0.22em] text-amber-400/80'
+                                        : key.small
+                                        ? 'text-[5.5px] sm:text-[7px] text-slate-300'
+                                        : key.arrow
+                                        ? 'text-[6.5px] sm:text-[9px] text-cyan-300'
+                                        : 'text-[6.5px] sm:text-[9px] text-slate-100'
+                                    }`}
+                                    style={{
+                                      textShadow: isLit ? '0 0 6px rgba(56,189,248,0.9)' : 'none'
+                                    }}
+                                  >
+                                    {key.label}
+                                  </span>
+                                )}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      ))}
                     </div>
-                    <div className="relative overflow-hidden h-full">
-                      <div className={`marquee-strip strip-down ${isMarqueeHovered ? 'paused' : ''}`}>
-                        {[...LAPTOP_STRIPS.strip2, ...LAPTOP_STRIPS.strip2].map((p, idx) => (
-                          <LaptopCard key={`s2-${idx}`} project={p} />
-                        ))}
-                      </div>
-                    </div>
+
+                    {/* Right Stereo Speaker Grille */}
+                    <div
+                      className="hidden sm:block w-8 md:w-11 rounded-md opacity-60 shrink-0"
+                      style={{
+                        backgroundImage: 'radial-gradient(rgba(2,6,23,0.95) 1.2px, transparent 1.2px)',
+                        backgroundSize: '4.5px 4.5px'
+                      }}
+                    />
+                  </div>
+
+                  {/* Large Centered Force Touch Glass Trackpad */}
+                  <div className="mt-2 sm:mt-3 flex justify-center">
+                    <div
+                      className="w-[34%] h-[34px] sm:h-[52px] md:h-[60px] rounded-lg border border-slate-500/45"
+                      style={{
+                        background: 'linear-gradient(145deg, #1e293b 0%, #0f172a 60%, #1e293b 100%)',
+                        boxShadow: 'inset 0 1px 4px rgba(0,0,0,0.65), 0 1px 0 rgba(255,255,255,0.12)'
+                      }}
+                    />
+                  </div>
+
+                  {/* Flush Front Aluminum Chassis Edge & Thumb Notch attached directly to 3D deck */}
+                  <div
+                    className="absolute left-0 right-0 top-full h-[12px] sm:h-[15px] rounded-b-[10px]"
+                    style={{
+                      transformOrigin: 'top center',
+                      transform: 'rotateX(-48deg)',
+                      background: 'linear-gradient(180deg, #94a3b8 0%, #334155 45%, #0f172a 100%)',
+                      boxShadow: '0 14px 30px rgba(0,0,0,0.9)'
+                    }}
+                  >
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-16 sm:w-24 h-[4px] sm:h-[5px] rounded-b-md bg-slate-950/90 border-x border-b border-slate-600/40" />
                   </div>
                 </div>
               </div>
@@ -571,7 +809,7 @@ export default function Cinematic3DHero({ onExploreProjects }) {
 
 function LaptopCard({ project }) {
   return (
-    <div className="bg-[#101020] border border-slate-800 rounded-xl overflow-hidden mb-2 shadow-md">
+    <div className="bg-[#101020] border border-slate-800 rounded-lg overflow-hidden mb-1.5 shadow-md">
       <div className="relative aspect-[16/10] bg-slate-950 overflow-hidden">
         <img
           src={project.img}
@@ -579,12 +817,12 @@ function LaptopCard({ project }) {
           className="w-full h-full object-cover object-top"
           loading="lazy"
         />
-        <span className="absolute top-1 left-1 px-1.5 py-0.5 rounded text-[8px] font-black bg-slate-950/85 text-amber-300 border border-slate-800">
+        <span className="absolute top-1 left-1 px-1 py-0.5 rounded text-[7px] font-black bg-slate-950/85 text-amber-300 border border-slate-800">
           {project.badge}
         </span>
       </div>
-      <div className="p-1.5 text-center bg-[#0d0d1a]">
-        <div className="text-[10px] font-bold text-white truncate">{project.title}</div>
+      <div className="p-1 text-center bg-[#0d0d1a]">
+        <div className="text-[9px] font-bold text-white truncate">{project.title}</div>
       </div>
     </div>
   );

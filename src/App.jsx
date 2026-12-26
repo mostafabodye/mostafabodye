@@ -20,8 +20,8 @@ import Cinematic3DHero from './components/Cinematic3DHero';
 
 // ── PRIMARY CATEGORIES ─────────────
 const NAV_CATEGORIES = [
-  { id: 'all', en: 'All Projects', ar: 'جميع المشاريع', icon: Layers, titleEn: 'All Featured & Enterprise Projects', titleAr: 'مواقعنا والأوناش ثم السعودية والإمارات ومصر' },
-  { id: 'winch', en: 'Winches & Fleet', ar: 'مواقع الأوناش', icon: Truck, titleEn: 'Winch & Roadside Rescue Websites', titleAr: 'مواقع الأوناش والإنقاذ السريع' },
+  { id: 'all', en: 'All Projects', ar: 'جميع المشاريع', icon: Layers, titleEn: 'Portfolio Showcase', titleAr: 'معرض الأعمال الكامل' },
+  { id: 'winch', en: 'Auto & Rescue', ar: 'سيارات وإنقاذ', icon: Truck, titleEn: 'Roadside Rescue & Automotive', titleAr: 'خدمات الإنقاذ والسيارات' },
   { id: 'companies', en: 'Companies', ar: 'شركات', icon: Building2, titleEn: 'Companies Websites', titleAr: 'مواقع الشركات' },
   { id: 'ecommerce', en: 'Ecommerce', ar: 'تجارة إلكترونية', icon: ShoppingCart, titleEn: 'Ecommerce Websites', titleAr: 'مواقع المتاجر والبراندات' },
   { id: 'courses', en: 'Courses', ar: 'كورسات', icon: GraduationCap, titleEn: 'Courses Websites', titleAr: 'منصات الكورسات والتعليم' },
